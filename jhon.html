@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Home Peças — peças essenciais com procedência e entrega rápida.">
+  <title>Home Peças | Curva A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="jhon.css">
+</head>
+<body>
+  <div class="topbar">Frete grátis para compras acima de R$ 299 <span>•</span> Compra 100% segura</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Home Peças - início">
+      <span class="brand-mark">H</span>
+      <span>HOME <b>PEÇAS</b></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#produtos">Produtos</a>
+      <a href="#vantagens">Vantagens</a>
+      <a href="#contato">Atendimento</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Abrir carrinho">
+      <span>Meu carrinho</span>
+      <strong id="cartCount">0</strong>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">SELEÇÃO CURVA A</span>
+        <h1>As peças que mais giram.<br><em>O preço que faz sentido.</em></h1>
+        <p>Produtos essenciais, procedência garantida e despacho rápido para você não ficar parado.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#produtos">Ver mais vendidos <span>→</span></a>
+          <div class="rating"><strong>4,9</strong><span>★★★★★<small>+2.400 avaliações</small></span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="gear">⚙</div>
+        <div class="hero-badge"><b>Até 18%</b><span>de desconto</span></div>
+      </div>
+    </section>
+
+    <section class="brands-showcase" aria-labelledby="brandsTitle">
+      <div class="brands-heading">
+        <span class="eyebrow">MARCAS QUE COMERCIALIZAMOS</span>
+        <h2 id="brandsTitle">As melhores marcas em um só lugar.</h2>
+        <p>Trabalhamos sob consulta e disponibilidade em nossas distribuidoras.</p>
+      </div>
+      <div class="brand-wall" aria-label="Marcas disponíveis sob consulta">
+        <span class="brand-logo bosch">BOSCH</span>
+        <span class="brand-logo cofap">COFAP</span>
+        <span class="brand-logo ngk">NGK</span>
+        <span class="brand-logo nakata">NAKATA</span>
+        <span class="brand-logo monroe">MONROE</span>
+        <span class="brand-logo skf">SKF</span>
+        <span class="brand-logo mahle">MAHLE</span>
+        <span class="brand-logo mann">MANN-FILTER</span>
+        <span class="brand-logo tecfil">TECFIL</span>
+        <span class="brand-logo gates">GATES</span>
+        <span class="brand-logo dayco">DAYCO</span>
+        <span class="brand-logo delphi">DELPHI</span>
+        <span class="brand-logo denso">DENSO</span>
+        <span class="brand-logo valeo">VALEO</span>
+        <span class="brand-logo marelli">MARELLI</span>
+        <span class="brand-logo trw">TRW</span>
+        <span class="brand-logo frasle">FRAS-LE</span>
+        <span class="brand-logo cobreq">COBREQ</span>
+        <span class="brand-logo heliar">HELIAR</span>
+        <span class="brand-logo moura">MOURA</span>
+      </div>
+      <small class="brand-disclaimer">As marcas pertencem aos seus respectivos titulares. A Home Peças atua como revendedora independente, sem vínculo oficial, salvo quando expressamente informado.</small>
+    </section>
+
+    <section class="benefits" id="vantagens">
+      <article><span>✓</span><div><b>Procedência garantida</b><small>Somente marcas confiáveis</small></div></article>
+      <article><span>↗</span><div><b>Envio no mesmo dia</b><small>Pedidos aprovados até 14h</small></div></article>
+      <article><span>♙</span><div><b>Atendimento técnico</b><small>Ajuda para escolher certo</small></div></article>
+    </section>
+
+    <section class="catalog" id="produtos">
+      <div class="section-heading">
+      <div><span class="eyebrow dark">CATÁLOGO DE FILTROS</span><h2>Filtros individuais e kits</h2></div>
+        <p>Busque pela montadora, veículo ou código. Preços de referência para Recife e região; confirme marca, estoque e aplicação antes da compra.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="filters" id="filters"></div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Veículo ou código do filtro..." aria-label="Buscar por veículo ou código do filtro"></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="cta" id="contato">
+      <div><span class="eyebrow">NÃO ENCONTROU O QUE PRECISA?</span><h2>Fale com quem entende de peça.</h2><p>Nossa equipe ajuda você a confirmar a aplicação correta antes da compra.</p></div>
+      <a href="https://wa.me/5581993367252?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Home%20Pe%C3%A7as%20e%20gostaria%20de%20ajuda%20para%20encontrar%20uma%20pe%C3%A7a." target="_blank" rel="noopener">Chamar no WhatsApp <span>→</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">H</span><span>HOME <b>PEÇAS</b></span></a><p>Peças certas. Negócios que giram.</p><small>© 2026 Home Peças. Todos os direitos reservados.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+    <div class="cart-header"><div><span>SEU PEDIDO</span><h2>Carrinho</h2></div><button id="closeCart" aria-label="Fechar carrinho">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary"><div><span>Total</span><strong id="cartSubtotal">R$ 0,00</strong></div><small>Valor final, marca e disponibilidade confirmados pelo atendimento</small><button id="checkoutButton">Finalizar pelo WhatsApp <span>→</span></button></div>
+  </aside>
+  <div class="toast" id="toast">Produto adicionado ao carrinho</div>
+  <a class="whatsapp-float" href="https://wa.me/5581993367252?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Home%20Pe%C3%A7as%20e%20gostaria%20de%20ajuda%20para%20encontrar%20uma%20pe%C3%A7a." target="_blank" rel="noopener" aria-label="Falar com a Home Peças pelo WhatsApp" title="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3A12.92 12.92 0 0 0 5.08 22.78L3 29l6.43-2.02A12.95 12.95 0 1 0 16.04 3Zm0 23.72a10.72 10.72 0 0 1-5.46-1.49l-.39-.23-3.81 1.2 1.24-3.7-.25-.38a10.74 10.74 0 1 1 8.67 4.6Zm5.89-8.04c-.32-.16-1.91-.94-2.21-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.23-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.22-.32.32-.54.11-.21.06-.4-.02-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.55-.73-.56h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.03.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Visualização ampliada do produto" aria-hidden="true">
+    <button class="viewer-close" id="viewerClose" aria-label="Fechar foto">×</button>
+    <button class="viewer-nav viewer-prev" id="viewerPrev" aria-label="Foto anterior">‹</button>
+    <div class="viewer-stage">
+      <img id="viewerImage" src="" alt="">
+      <p id="viewerCaption"></p>
+      <small>Clique na foto para ampliar</small>
+    </div>
+    <button class="viewer-nav viewer-next" id="viewerNext" aria-label="Próxima foto">›</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
